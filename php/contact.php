@@ -43,7 +43,7 @@
 	$email = $_POST['email'];
 	$message = $_POST['message'];
 	$from = $email;
-	$to = 'andrew@mapletechitstudio.tech';  // please change this email id
+	$to = 'thitsannoo1234@gmail.com';  // please change this email id
 	$subject = 'Contact Form : From Maple Tech Website';
 
 	$body = "From: $name\n E-Mail: $email\n Message:\n $message";
