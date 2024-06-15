@@ -1012,13 +1012,13 @@ General Styles - FlexSlider
 .flex-direction-nav .flex-prev {
   opacity: 0;
   left: 0;
-  cursor: url(../images/prev-light.png), e-resize;
+  cursor: url(../images/left-arrow.png), e-resize;
 }
 
 .flex-direction-nav .flex-next {
   opacity: 0;
   right: 0;
-  cursor: url(../images/next-light.png), e-resize;
+  cursor: url(../images/right-arrow.png), e-resize;
 }
 
 .flex-control-nav {
@@ -1061,7 +1061,8 @@ Hero Slider
 
 .hero-slider .slides > li {
   display: none;
-  -webkit-backface-visibility: hidden;
+-webkit-backface-visibility: hidden;
+backface-visibility: hidden;
 }
 
 .hero-slider,
@@ -1201,8 +1202,6 @@ General Styles - Owlcarousel
   z-index: 9999;
   -webkit-animation: load 0.8s infinite linear;
   -moz-animation: load 0.8s infinite linear;
-  ms-animation: load 0.8s infinite linear;
-  o-animation: load 0.8s infinite linear;
   animation: load 0.8s infinite linear;
 }
 
