@@ -1943,25 +1943,6 @@ Google map
   color: #aaa;
 }
 
-.work-item:hover .work-image:after {
-  background: rgba(0, 0, 0, 0.6);
-}
-
-.work-item:hover .work-image > img {
-  -webkit-transform: scale(1.1) rotate(2deg);
-  -ms-transform: scale(1.1) rotate(2deg);
-  transform: scale(1.1) rotate(2deg);
-}
-
-.work-item:hover .work-caption {
-  bottom: 50%;
-  opacity: 1;
-  z-index: 3;
-  -webkit-transform: translateY(50%);
-  -ms-transform: translateY(50%);
-  transform: translateY(50%);
-}
-
 /* Work item white background*/
 .works-grid.works-hover-w .work-title {
   color: #111;
