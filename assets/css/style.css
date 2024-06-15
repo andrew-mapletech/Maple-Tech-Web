@@ -1832,12 +1832,13 @@ Google map
 
 .video-title {
   letter-spacing: 4px;
-  font-size: 30px;
+  font-size: 40px;
   margin: 10px 0 0;
+  color: #FFF;
 }
 
 .video-subtitle {
-  color: rgba(255, 255, 255, 0.5);
+  color: #fff;
 }
 
 /*--------------------------------------------------------------
