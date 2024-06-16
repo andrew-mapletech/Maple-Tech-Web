@@ -1877,6 +1877,7 @@ Google map
   width: 50%;
   float: left;
   margin: 0;
+  
 }
 
 .works-grid-3 .work-item {
@@ -1904,12 +1905,14 @@ Google map
 .work-image {
   position: relative;
   overflow: hidden;
+  border-radius: 30px;
 }
 
 .work-image img {
   display: block;
   overflow: hidden;
   width: 100%;
+  border-radius: 30px;
 }
 
 .work-image:after {
