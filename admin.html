@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en-CA">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Inventory Admin | Maple Tech IT Studio</title>
+<meta name="description" content="Manage refurbished computer listings.">
+<meta name="theme-color" content="#0e0f11">
+<meta name="color-scheme" content="light">
+<meta name="robots" content="noindex,nofollow">
+<link rel="canonical" href="https://mapletechitstudio.tech/admin.html">
+<link rel="icon" type="image/png" href="assets/images/logomp.png">
+<link rel="apple-touch-icon" href="assets/images/logomp.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Maple Tech IT Studio">
+<meta property="og:title" content="Inventory Admin | Maple Tech IT Studio">
+<meta property="og:description" content="Manage refurbished computer listings.">
+<meta property="og:image" content="https://mapletechitstudio.tech/assets/images/logomp.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/site.css">
+
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header"><div class="wrap nav">
+<a class="brand" href="index.html"><img src="assets/images/logomp.png" alt="" width="38" height="38"><span>Maple Tech IT Studio</span></a>
+<button class="menu-btn" aria-expanded="false" aria-controls="nav-links" aria-label="Menu"><span></span><span></span><span></span></button>
+<ul class="nav-links" id="nav-links"><li><a href="index.html">Home</a></li><li><a href="services.html">Services</a></li><li><a href="refurbished.html">Refurbished PCs</a></li><li><a href="about.html">About</a></li><li><a href="contact.html">Contact</a></li><li><a class="btn btn-primary btn-sm" href="contact.html#request">Request Service</a></li></ul>
+</div></header>
+<main id="main">
+
+<section class="page-hero"><div class="wrap">
+<p class="eyebrow">Admin</p><h1>Manage refurbished PCs.</h1>
+<p class="lead">Add, edit or remove computers here, then download the updated file and upload it to your website as <strong>data/inventory.json</strong>. Upload photos to <strong>assets/pcs/</strong>. Nothing is changed on the live site until you upload the file.</p>
+</div></section>
+<section class="alt" style="padding-top:48px"><div class="wrap">
+<div class="cta-row" style="margin:0 0 24px"><button class="btn btn-primary btn-sm" id="a-new" type="button">Add computer</button><button class="btn btn-outline btn-sm" id="a-dl" type="button">Download inventory.json</button><label class="btn btn-outline btn-sm" for="a-load" style="cursor:pointer">Load a file</label><input id="a-load" type="file" accept="application/json" hidden></div>
+<div id="a-list" class="products"></div>
+<form id="a-form" class="card" style="margin-top:32px;display:none">
+<h3 id="a-title">Computer</h3>
+<div class="form">
+<div class="row"><div class="field"><label for="p-name">Product name</label><input id="p-name"></div><div class="field"><label for="p-price">Selling price (CAD)</label><input id="p-price" type="number" min="0" step="1"></div></div>
+<div class="row"><div class="field"><label for="p-cpu">Processor</label><input id="p-cpu"></div><div class="field"><label for="p-ram">RAM</label><input id="p-ram" placeholder="e.g. 16 GB"></div></div>
+<div class="row"><div class="field"><label for="p-storage">Storage</label><input id="p-storage" placeholder="e.g. 512 GB SSD"></div><div class="field"><label for="p-gpu">Graphics</label><input id="p-gpu"></div></div>
+<div class="row"><div class="field"><label for="p-os">Operating system</label><input id="p-os"></div><div class="field"><label for="p-cond">Condition</label><input id="p-cond"></div></div>
+<div class="row"><div class="field"><label for="p-war">Warranty information</label><input id="p-war"></div><div class="field"><label for="p-status">Availability</label><select id="p-status"><option value="available">Available</option><option value="reserved">Reserved</option><option value="sold">Sold</option></select></div></div>
+<div class="field"><label for="p-photos">Photo paths (one per line)</label><textarea id="p-photos" style="min-height:90px" placeholder="assets/pcs/my-pc-1.jpg"></textarea></div>
+<div class="field"><label for="p-notes">Notes (optional)</label><textarea id="p-notes" style="min-height:90px"></textarea></div>
+<div class="cta-row" style="margin:0"><button class="btn btn-primary btn-sm" type="submit">Save computer</button><button class="btn btn-outline btn-sm" type="button" id="a-cancel">Cancel</button></div>
+</div></form>
+</div></section>
+
+</main>
+<footer class="site-footer"><div class="wrap">
+<div class="foot">
+<div><a class="brand" href="index.html"><img src="assets/images/logomp.png" alt="" width="34" height="34" style="background:#fff;border-radius:8px;padding:2px"><span>Maple Tech IT Studio</span></a>
+<p>Refurbished computers, repairs and home IT support in the Greater Toronto Area. Appointment-based; no retail storefront.</p></div>
+<div><h4>Explore</h4><ul><li><a href="services.html">Repair &amp; Upgrades</a></li><li><a href="services.html#home-it-support">Home IT Support</a></li><li><a href="refurbished.html">Refurbished PCs</a></li><li><a href="about.html">About</a></li></ul></div>
+<div><h4>Contact</h4><ul><li><a href="mailto:inquiry@mapletechitstudio.tech">inquiry@mapletechitstudio.tech</a></li><li><a href="contact.html#request">Request a service</a></li><li>Greater Toronto Area, Ontario</li></ul></div>
+</div>
+<div class="legal"><span>© <span id="yr">2026</span> Maple Tech IT Studio (MTIS). All rights reserved.</span><span>Technology, Made Reliable.</span></div>
+</div></footer>
+<script>document.getElementById('yr').textContent=new Date().getFullYear()</script>
+<script src="js/site.js"></script>
+<script src="js/fx.js"></script>
+<script>
+(function(){
+var d=document,$=function(i){return d.getElementById(i)},data={computers:[]},editing=-1;
+function esc(s){return String(s==null?'':s).replace(/[&<>"']/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]})}
+function list(){var el=$('a-list');if(!data.computers.length){el.innerHTML='<div class="empty" style="grid-column:1/-1"><h3>No computers yet</h3><p>Choose Add computer to create your first listing.</p></div>';return}
+el.innerHTML=data.computers.map(function(p,i){return '<article class="product"><div class="product-body"><div class="product-top"><h3>'+esc(p.name)+'</h3><span class="price">'+(typeof p.price==='number'?'CA$'+p.price:'')+'</span></div><p style="color:var(--muted);font-size:.92rem">'+esc(p.status||'available')+' · '+esc(p.processor||'')+'</p><div style="display:flex;gap:8px"><button class="btn btn-outline btn-sm" data-e="'+i+'">Edit</button><button class="btn btn-outline btn-sm" data-r="'+i+'">Remove</button></div></div></article>'}).join('')}
+var F={name:'p-name',processor:'p-cpu',ram:'p-ram',storage:'p-storage',graphics:'p-gpu',os:'p-os',condition:'p-cond',warranty:'p-war',status:'p-status',notes:'p-notes'};
+function open(i){editing=i;var p=i>=0?data.computers[i]:{status:'available'};$('a-form').style.display='block';$('a-title').textContent=i>=0?'Edit computer':'Add computer';
+Object.keys(F).forEach(function(k){$(F[k]).value=p[k]||''});$('p-price').value=typeof p.price==='number'?p.price:'';$('p-photos').value=(p.photos||[]).join('\n');$('a-form').scrollIntoView({behavior:'smooth'})}
+$('a-new').onclick=function(){open(-1)};$('a-cancel').onclick=function(){$('a-form').style.display='none'};
+$('a-list').addEventListener('click',function(e){var t=e.target;if(t.dataset.e!==undefined)open(+t.dataset.e);if(t.dataset.r!==undefined&&data.computers[+t.dataset.r]&&t.textContent==='Remove'){t.textContent='Click again to confirm';return}
+if(t.dataset.r!==undefined&&t.textContent==='Click again to confirm'){data.computers.splice(+t.dataset.r,1);list()}});
+$('a-form').addEventListener('submit',function(e){e.preventDefault();var p={};Object.keys(F).forEach(function(k){var v=$(F[k]).value.trim();if(v)p[k]=v});
+if(!p.name){$('p-name').focus();return}var pr=$('p-price').value;if(pr!=='')p.price=Number(pr);var ph=$('p-photos').value.split('\n').map(function(s){return s.trim()}).filter(Boolean);if(ph.length)p.photos=ph;
+if(editing>=0)data.computers[editing]=p;else data.computers.push(p);$('a-form').style.display='none';list()});
+$('a-dl').onclick=function(){var b=new Blob([JSON.stringify({computers:data.computers},null,2)],{type:'application/json'}),a=d.createElement('a');a.href=URL.createObjectURL(b);a.download='inventory.json';a.click()};
+$('a-load').onchange=function(e){var f=e.target.files[0];if(!f)return;var r=new FileReader();r.onload=function(){try{data=JSON.parse(r.result);data.computers=data.computers||[];list()}catch(x){alert('That file is not valid JSON.')}};r.readAsText(f)};
+fetch('data/inventory.json',{cache:'no-cache'}).then(function(r){return r.json()}).then(function(j){data.computers=j.computers||[];list()}).catch(list);
+})();
+</script>
+</body>
+</html>

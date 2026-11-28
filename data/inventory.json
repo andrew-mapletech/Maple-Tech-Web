@@ -1,0 +1,4 @@
+{
+  "_help": "Add one object per computer to the 'computers' list. status is 'available', 'reserved' or 'sold'. price is a number in CAD. photos is a list of image paths, e.g. 'assets/pcs/dell-optiplex-1.jpg'. Leave out any field you do not need. You can also edit this file with admin.html.",
+  "computers": []
+}
