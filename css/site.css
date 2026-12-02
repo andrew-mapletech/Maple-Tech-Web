@@ -302,3 +302,19 @@ section{padding-block:clamp(64px,10vw,120px)}
   .ticker-track,.hero::after,.hero-art::before{animation:none!important}
   .steps li::after{transform:scaleX(1)}
 }
+
+/* Home hero fills the first screen (viewport minus 68px header) */
+.hero{min-height:calc(100vh - 68px);min-height:calc(100svh - 68px);display:flex;align-items:center}
+.hero>.wrap{width:100%}
+@media (max-width:900px){.hero{min-height:0;display:block}}
+
+/* Parts inventory tables */
+.stock{margin-top:32px}.stock h3{margin-bottom:12px}
+.stock-scroll{overflow-x:auto;border:1px solid var(--line);border-radius:var(--radius);background:var(--surface)}
+.stock table{width:100%;border-collapse:collapse;font-size:.92rem;white-space:nowrap}
+.stock th,.stock td{padding:10px 16px;text-align:left;border-bottom:1px solid var(--line)}
+.stock th{color:var(--muted);font-weight:600;font-size:.8rem;text-transform:uppercase;letter-spacing:.04em}
+.stock .num{text-align:right}
+.stock tfoot td{font-weight:700;border-bottom:0}
+.stock tbody tr:hover{background:rgba(255,255,255,.03)}
+.stock[hidden],.stock tr[hidden]{display:none}
