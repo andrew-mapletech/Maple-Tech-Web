@@ -51,20 +51,17 @@
     ev.preventDefault();
     status.className = 'form-status'; status.textContent = '';
     if (!validate()) { var bad = $('[aria-invalid="true"]', form); if (bad) bad.focus(); return; }
-    var submit = $('button[type="submit"]', form); submit.disabled = true; submit.textContent = 'Sending…';
-    fetch(form.action, { method: 'POST', body: new FormData(form), headers: { 'Accept': 'application/json' } })
-      .then(function (r) { return r.json().then(function (j) { return { ok: r.ok, j: j }; }); })
-      .then(function (res) {
-        if (res.ok && res.j.ok) {
-          form.reset();
-          status.className = 'form-status ok';
-          status.textContent = 'Thank you. Your request has been sent and we will reply by email, usually within 1–2 business days.';
-        } else { throw new Error((res.j && res.j.error) || 'failed'); }
-      })
-      .catch(function () {
-        status.className = 'form-status bad';
-        status.textContent = 'Sorry, your request could not be sent. Please email inquiry@mapletechitstudio.tech directly.';
-      })
-      .then(function () { submit.disabled = false; submit.textContent = 'Send request'; status.scrollIntoView({ block: 'nearest', behavior: 'smooth' }); });
+    // Resend isn't set up yet: open the visitor's email app with the request prefilled.
+    // (To use the server form again, restore the fetch(form.action, ...) call to php/request.php.)
+    if ($('#website').value) return;
+    var cats = { pc: 'Refurbished PC inquiry', repair: 'Computer repair', upgrade: 'Hardware upgrade', 'home-it': 'Home IT support', other: 'Other' };
+    var v = function (id) { return $('#' + id).value.trim(); };
+    var body = 'Name: ' + v('name') + '\nEmail: ' + v('email') + '\nPhone: ' + (v('phone') || '-') +
+      '\nCategory: ' + (cats[v('category')] || v('category')) + '\nPreferred time: ' + (v('when') || '-') +
+      '\n\n' + v('details');
+    window.location.href = 'mailto:inquiry@mapletechitstudio.tech?subject=' +
+      encodeURIComponent('Service request: ' + (cats[v('category')] || v('category'))) + '&body=' + encodeURIComponent(body);
+    status.className = 'form-status ok';
+    status.textContent = 'Your email app should open with your request ready to send. If it does not, please email inquiry@mapletechitstudio.tech directly.';
   });
 })();
