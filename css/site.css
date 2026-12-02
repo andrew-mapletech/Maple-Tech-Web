@@ -318,3 +318,8 @@ section{padding-block:clamp(64px,10vw,120px)}
 .stock tfoot td{font-weight:700;border-bottom:0}
 .stock tbody tr:hover{background:rgba(255,255,255,.03)}
 .stock[hidden],.stock tr[hidden]{display:none}
+
+/* Service card photos */
+.card-photo{display:block;height:auto;width:calc(100% + 64px);max-width:none;margin:-36px -32px 8px;aspect-ratio:1/1;object-fit:cover;object-position:50% 45%;border-radius:var(--radius) var(--radius) 0 0}
+
+.hero-art img{object-position:62% 50%}
